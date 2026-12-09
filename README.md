@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://taukhir.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-View_my_work-ff6b35?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://taukhir.github.io/shopverse/"><img src="https://img.shields.io/badge/Docs-ShopVerse_live-4051c7?style=for-the-badge&logo=docusaurus&logoColor=white" alt="ShopVerse live documentation" /></a>
+  <a href="https://taukhir.github.io/shopverse-docs/"><img src="https://img.shields.io/badge/Docs-ShopVerse_live-4051c7?style=for-the-badge&logo=docusaurus&logoColor=white" alt="ShopVerse live documentation" /></a>
   <a href="https://taukhir.github.io/portfolio/shopverse-demo.html"><img src="https://img.shields.io/badge/Demo-ShopVerse_static-14b8a6?style=for-the-badge&logo=angular&logoColor=white" alt="ShopVerse static demo" /></a>
   <a href="https://github.com/taukhir/shopverse"><img src="https://img.shields.io/badge/Architecture-ShopVerse-20252d?style=for-the-badge&logo=github&logoColor=white" alt="ShopVerse" /></a>
   <a href="https://www.linkedin.com/in/tauqeer-ahmed-java"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -30,7 +30,7 @@ I focus on distributed systems, event-driven architecture, platform reliability,
 | Project | What it demonstrates |
 | --- | --- |
 | [**ShopVerse**](https://github.com/taukhir/shopverse) | Spring Boot Microservices, Kafka SAGA, outbox, JWT/JWKS, observability, Docker, CI, and ADRs |
-| [**ShopVerse Live Docs**](https://taukhir.github.io/shopverse/) | Docusaurus knowledge base covering architecture, reliability, security, operations, and runbooks |
+| [**ShopVerse Live Docs**](https://taukhir.github.io/shopverse-docs/) | Docusaurus knowledge base covering architecture, reliability, security, operations, and runbooks |
 | [**ShopVerse Static Demo**](https://taukhir.github.io/portfolio/shopverse-demo.html) | Reviewable Angular commerce flow without starting backend services |
 | [**ShopVerse Web**](https://github.com/taukhir/shopverse/tree/master/shopverse-web) | Angular storefront and operations UI integrated with the backend platform |
 | [**Architecture decisions**](https://github.com/taukhir/shopverse/tree/master/documentation/docs/architecture/adr) | Concise records of system trade-offs and design rationale |
@@ -57,7 +57,7 @@ I focus on distributed systems, event-driven architecture, platform reliability,
 
 ## Career Snapshot
 
-- **Nagarro:** enterprise POCs, scalable backend services, workflow automation, and architecture evaluation.
+- **Nagarro (Amway Next Gen):** checkout and commerce services — API contracts, Kafka event propagation, promotion integrations, inventory correctness, and peer code reviews.
 - **HCLTech:** Kubernetes reliability, observability modernization, CVE remediation, and production readiness.
 - **Wissen Technology — Morgan Stanley client:** Microservices modernization, Angular upgrades, reporting automation, and delivery leadership.
 - **Optum:** FHIR, HL7, Kafka, and Spring Boot healthcare data flows.
@@ -66,7 +66,7 @@ I focus on distributed systems, event-driven architecture, platform reliability,
 ## Contact
 
 - [Portfolio](https://taukhir.github.io/portfolio/)
-- [ShopVerse live documentation](https://taukhir.github.io/shopverse/)
+- [ShopVerse live documentation](https://taukhir.github.io/shopverse-docs/)
 - [ShopVerse static demo](https://taukhir.github.io/portfolio/shopverse-demo.html)
 - [LinkedIn](https://www.linkedin.com/in/tauqeer-ahmed-java)
 - [Email](mailto:tauqeerahmed.dev@gmail.com)
