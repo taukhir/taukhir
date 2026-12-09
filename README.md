@@ -57,9 +57,9 @@ I focus on distributed systems, event-driven architecture, platform reliability,
 
 ## Career Snapshot
 
-- **Nagarro (Amway Next Gen):** checkout and commerce services — API contracts, Kafka event propagation, promotion integrations, inventory correctness, and peer code reviews.
+- **Nagarro:** checkout and commerce services — API contracts, Kafka event propagation, promotion integrations, inventory correctness, and peer code reviews.
 - **HCLTech:** Kubernetes reliability, observability modernization, CVE remediation, and production readiness.
-- **Wissen Technology — Morgan Stanley client:** Microservices modernization, Angular upgrades, reporting automation, and delivery leadership.
+- **Wissen Technology — investment-bank client:** Microservices modernization, Angular upgrades, reporting automation, and delivery leadership.
 - **Optum:** FHIR, HL7, Kafka, and Spring Boot healthcare data flows.
 - **Tecnotree:** event-driven telecom billing and Camunda/BPMN workflow automation.
 
